@@ -41,7 +41,7 @@ Detail-oriented, proactive, and passionate about quality at every stage of the s
 | Project | Description | Tech |
 |---|---|---|
 | 🔜 Playwright E2E suite | End-to-end test suite with Page Object Model pattern | Playwright · TypeScript |
-| 🔜 Selenium framework | Regression automation framework (based on professional experience at Epam Neoris & Skye Group) | Selenium WebDriver · Java · TestNG |
+
 
 ---
 
