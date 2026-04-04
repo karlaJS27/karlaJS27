@@ -29,7 +29,7 @@ Detail-oriented, proactive, and passionate about quality at every stage of the s
 
 | Project | Description | Tech |
 |---|---|---|
-| **[MCP Weather Server](./main.ts)** | MCP server exposing a `fetch-weather` tool that queries real-time weather by city using the Open-Meteo API | TypeScript · MCP SDK · Zod |
+| **[MCP Weather Server](.https://github.com/karlaJS27/MCPweather)** | MCP server exposing a `fetch-weather` tool that queries real-time weather by city using the Open-Meteo API | TypeScript · MCP SDK · Zod |
 | 🔜 LLM-assisted test generation | Using Claude to auto-generate test cases from user stories | Claude API · Prompt Engineering |
 | 🔜 AI QA agent | Autonomous QA agent using MCP + Claude Code | MCP · Claude Code |
 
